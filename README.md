@@ -1,8 +1,8 @@
 # Learning C / C++
 
-Repository with exercises and practical lessons from the 1st semester of the Systems Development course at EtecVAW - Vasco Antonio Venchiarutti.
+[Português](README.pt-BR.md)
 
----
+Repository with exercises and practical lessons from the 1st semester of the Systems Development course at EtecVAV - Vasco Antonio Venchiarutti.
 
 ## Structure
 
@@ -15,8 +15,6 @@ Language-C/
     └── OBI/     → Brazilian Olympiad in Informatics problems
 ```
 
----
-
 ## C Lessons
 
 | Folder | Content | Topics |
@@ -28,11 +26,9 @@ Language-C/
 | `Lesson05/` | Pointers | `*`, `&`, memory address, pass by reference |
 | `Lesson06/` | Structs | `typedef`, `struct`, array of structs, functions with structs |
 
----
-
 ## C++ Lists
 
-### L1 — Loops, Conditions and Logic
+### L1: Loops, Conditions and Logic
 
 | Exercise | Description |
 |----------|-------------|
@@ -47,7 +43,7 @@ Language-C/
 | ex09 | Fibonacci sequence up to a number (50–100) |
 | ex10 | Guessing game with random number |
 
-### L2 — Functions and Vectors
+### L2: Functions and Vectors
 
 | Exercise | Description |
 |----------|-------------|
@@ -77,8 +73,6 @@ Language-C/
 | Year | Problems |
 |------|----------|
 | 2021 | `tempo`, `torneio`, `zero` |
-
----
 
 ## How to run
 
