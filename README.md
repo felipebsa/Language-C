@@ -1,17 +1,18 @@
 # Learning C / C++
 
-Repository with exercises and practical lessons from the 1st semester of the Systems Development course at EtecVAW - Vasco Antonio Vechiarutti.
+Repository with exercises and practical lessons from the 1st semester of the Systems Development course at EtecVAW - Vasco Antonio Venchiarutti.
 
 ---
 
 ## Structure
 
 ```
-Linguagem-C/
-├── aula01~06/   → C language lessons
+Language-C/
+├── Lesson01~06/ → C language lessons
 └── C++/
     ├── L1/      → Exercise list 1 (loops, conditions, logic)
-    └── L2/      → Exercise list 2 (functions, vectors, algorithms)
+    ├── L2/      → Exercise list 2 (functions, vectors, algorithms)
+    └── OBI/     → Brazilian Olympiad in Informatics problems
 ```
 
 ---
@@ -71,13 +72,19 @@ Linguagem-C/
 | ex19 | Separate even/odd, sort, sum into third vector |
 | ex20 | Find the third smallest value in a vector |
 
+### OBI
+
+| Year | Problems |
+|------|----------|
+| 2021 | `tempo`, `torneio`, `zero` |
+
 ---
 
 ## How to run
 
 ```bash
 # C files
-gcc aula01/BMI_calculator.c -o programa
+gcc Lesson01/BMI_calculator.c -o programa
 ./programa
 
 # C++ files
